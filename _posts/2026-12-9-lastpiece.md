@@ -17,3 +17,5 @@ Comprehensive materials list for this Piece
   so I would have more room to work with. I would also recommend using felt more often - it was super helpful!
 
 ![stageoneshirtalligator](https://jupiter40444.github.io/assets/img/stageoneshirtalligator.gif)  
+![beltdemo](https://jupiter40444.github.io/assets/img/beltdemo.png)  
+![beltelectricdemo](https://jupiter40444.github.io/assets/img/beltelectricdemo.png)  
