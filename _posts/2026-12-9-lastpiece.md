@@ -19,3 +19,5 @@ Comprehensive materials list for this Piece
 ![stageoneshirtalligator](https://jupiter40444.github.io/assets/img/stageoneshirtalligator.gif)  
 ![beltdemo](https://jupiter40444.github.io/assets/img/beltdemo.png)  
 ![beltelectricdemo](https://jupiter40444.github.io/assets/img/beltelectricdemo.png)  
+![beltworking](https://jupiter40444.github.io/assets/img/beltworking.png)  
+
