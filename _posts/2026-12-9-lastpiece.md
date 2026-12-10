@@ -1,22 +1,22 @@
 ---
 layout: post
-title: Most Complicated Piece
+title: Final Piece
 tags: [sewing, light pins, snaps, homemade buttons, final project]
 author: Jupiter Chapman
 ---
 Project Collection Piece title, Description, and Motivation: 
-  The T-Shirt. This portion of the project will help alert anyone surround the shirt wearer that they are in trouble!
-  when the temperature threshold, (which I set to room temp inside my code) the vibe board buzzes SOS. The buzzer plays
-  We Didn't Start the fire. I got the code for this by punching the midi into this website: https://www.oledanimationmaker.com/tools/arduino-buzzer-song-generator/tool.html
-  I did the midi by ear, but used this site as a jumping off point: https://xivmidi.com/files/a593de88-1302-4112-ad6f-314c9386e846
-  The buzzer will be sewn onto the belt and will run when connected with one of the snaps sewn onto the t shirt. 
+  The Belt. This portion of the project contains a buzzer and a small red LED light sewn into a small piece of felt sewn onto a belt.
+  when the temperature threshold, (which I set to room temp inside my code), the Arduino code runs, and runs through the conductive thread
+  on my t-shirt to a set of snaps which connect to the snaps on the felt attached to the belt.
+  
 Comprehensive materials list for this Piece
-  T-Shirt, Felt (for insulation purposes, which I still need to sew onto the shirt), embroidery floss (for decorative embroidery which I still need to add), Arduino and components,
-  cord to connect Arduino to laptop, conductive thread
+  Belt, Felt (attached to the belt), embroidery floss (for decorative embroidery which I still need to add), Arduino and components, conductive thread,
+  possibly hot glue to attach the felt to the belt (rather than sewing it, which did work but could be more secure). 
 2 tips to my past self
-  I would recommend being more delicate with the conductive thread, it is very difficult to end the trace. I would also recommend picking a slightly smaller and thicker t shirt. 
+  Last time I recommended being more delicate with the conductive thread, which I did this time and it paid off. I would recommend maybe trying to find a slightly thicker belt,
+  so I would have more room to work with. I would also recommend using felt more often - it was super helpful!
 
-Link to a video of the sound being played: https://youtube.com/shorts/GbiPbr6zMew?feature=share
+
 
 ![stageoneshirtalligator](https://jupiter40444.github.io/assets/img/stageoneshirtalligator.gif)   
 
