@@ -20,4 +20,4 @@ Comprehensive materials list for this Piece
 ![beltdemo](https://jupiter40444.github.io/assets/img/beltdemo.png)  
 ![beltelectricdemo](https://jupiter40444.github.io/assets/img/beltelectricdemo.png)  
 ![beltworking](https://jupiter40444.github.io/assets/img/beltworking.png)  
-
+The sound doesn't come through the photo - but I will demo in class!
