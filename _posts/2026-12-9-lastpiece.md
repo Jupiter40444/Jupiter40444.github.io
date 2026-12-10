@@ -16,11 +16,4 @@ Comprehensive materials list for this Piece
   Last time I recommended being more delicate with the conductive thread, which I did this time and it paid off. I would recommend maybe trying to find a slightly thicker belt,
   so I would have more room to work with. I would also recommend using felt more often - it was super helpful!
 
-
-
-![stageoneshirtalligator](https://jupiter40444.github.io/assets/img/stageoneshirtalligator.gif)   
-
-![stagetwoshirtalligator](https://jupiter40444.github.io/assets/img/stagetwoshirtalligator.gif) 
-
-![stagethreeshirtalligator](https://jupiter40444.github.io/assets/img/stagethreeshirtalligator.gif) 
-
+![stageoneshirtalligator](https://jupiter40444.github.io/assets/img/stageoneshirtalligator.gif)  
