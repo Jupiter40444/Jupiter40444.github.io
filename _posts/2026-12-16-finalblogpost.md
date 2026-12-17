@@ -14,6 +14,7 @@ We Didn't Start the Fire
 My main takeaway from this class (the most important thing I learned about course concepts, yourself, etc.): 
   My main takeaway was how important it is to break things into small pieces. This was obviously very helpful in coding, and its usually the first tip you learn, but I also found it to be very helpful in the sewing process.
 
+![demonstrationday](https://jupiter40444.github.io/assets/img/demonstrationday.png)
 
 Written version of my Project Collection Demonstration Pitch:
 
